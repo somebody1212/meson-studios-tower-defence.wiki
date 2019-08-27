@@ -67,6 +67,6 @@ This is a very rough idea of what's to come.
 * Musketeers
 * Berserkers
 
-
+` - *Hedge Wizard* only.
 
 
